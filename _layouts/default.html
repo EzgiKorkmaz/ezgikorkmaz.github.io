@@ -11,6 +11,22 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
     <![endif]-->
     {% include head-custom.html %}
+    <style>
+      @media screen and (min-width: 961px) {
+        header {
+          width: 290px;
+          max-height: calc(100vh - 60px);
+          overflow-y: auto;
+          padding-bottom: 20px;
+          box-sizing: border-box;
+        }
+      }
+      .news-list p {
+        margin: 0 0 6px 3mm;
+        line-height: 1.35;
+        font-size: 13px;
+      }
+    </style>
   </head>
   <body>
     <div class="wrapper">
@@ -27,27 +43,28 @@
         <p class="view"><a href="{{ site.github.repository_url }}">View the Project on GitHub <small>{{ site.github.repository_nwo }}</small></a></p>
         {% endif %}
 
-       
-
         {% if site.show_downloads %}
         <ul class="downloads">
-          <li><a href=" https://ezgikorkmaz.github.io/contact/ "> <span style="vertical-align: -10px;">Contact</span>  </a></li>
-          <li><a href=" https://x.com/EzgiKorkmazAI"> <span style="vertical-align: -10px;">Twitter</span> </a></li>
-          <li><a href=" https://ezgikorkmaz.github.io/counteractive-reinforcement-learning/ "> <span style="vertical-align: -10px;"> Blog </span> </a></li>
+          <li><a href="https://ezgikorkmaz.github.io/contact/"><span style="vertical-align: -10px;">Contact</span></a></li>
+          <li><a href="https://x.com/EzgiKorkmazAI"><span style="vertical-align: -10px;">Twitter</span></a></li>
+          <li><a href="https://ezgikorkmaz.github.io/counteractive-reinforcement-learning/"><span style="vertical-align: -10px;">Blog</span></a></li>
         </ul>
         {% endif %}
-         <p style="margin-bottom:0.0cm; margin-left:3mm"> 📜 Paper accepted to  <b style="color: #1265A8;">ICLR 2027</b> </a>! </p>
-        <p style="margin-bottom:0.05cm; margin-left:3mm"> 📜 Paper accepted to  <b style="color: #1265A8;">NeurIPS 2026</b> </a>! </p>
-        <p style="margin-bottom:1cm; margin-left:3mm"> 📜 Paper accepted as a ✨<b style="color: #000000;" >Spotlight</b>✨ to  <b style="color: #1265A8;">ICML 2026</b> </a>! </p>
-        <p style="margin-top:-1cm; margin-left:3mm"> 📜 Paper accepted as a ✨<b style="color: #000000;" >Spotlight</b>✨ to <a href="https://x.com/EzgiKorkmazAI/status/1969369822061330773"> <b>NeurIPS 2025</b> </a>! </p>
-        <p style="margin-top:-0.5cm; margin-left:3mm"> 📜 2 Papers accepted to <b style="color: #1265A8;">ICLR 2026</b>!</p>
-        <p style="margin-top:-0.5cm; margin-bottom:0.2cm; margin-left:3mm"> 📜 Paper accepted to <b style="color: #1265A8;">AAAI 2026</b> </a>! </p>
-        <p style="margin-top:-0.2cm; margin-bottom:0.2cm; margin-left:3mm"> 📜 I gave a <a href="https://sites.google.com/view/aisafety-aaai2025"> AAAI 2025 Tutorial </a>! </p>
+
+        <div class="news-list">
+          <p>📜 Paper accepted to <b style="color: #1265A8;">ICLR 2027</b>!</p>
+          <p>📜 Paper accepted to <b style="color: #1265A8;">NeurIPS 2026</b>!</p>
+          <p>📜 Paper accepted as a ✨<b style="color: #000000;">Spotlight</b>✨ to <b style="color: #1265A8;">ICML 2026</b>!</p>
+          <p>📜 Paper accepted as a ✨<b style="color: #000000;">Spotlight</b>✨ to <a href="https://x.com/EzgiKorkmazAI/status/1969369822061330773"><b>NeurIPS 2025</b></a>!</p>
+          <p>📜 2 Papers accepted to <b style="color: #1265A8;">ICLR 2026</b>!</p>
+          <p>📜 Paper accepted to <b style="color: #1265A8;">AAAI 2026</b>!</p>
+          <p>📜 I gave a <a href="https://sites.google.com/view/aisafety-aaai2025">AAAI 2025 Tutorial</a>!</p>
+        </div>
       </header>
       <section>
-        
+
       {{ content }}
-           
+
       </section>
     </div>
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
