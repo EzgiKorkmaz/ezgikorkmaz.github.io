@@ -20,7 +20,7 @@ I am a machine learning researcher and I hold a PhD in artificial intelligence a
 **[[ICML 2026]](https://openreview.net/forum?id=9ydYaIe1Qj)**
 [[Paper]](https://openreview.net/forum?id=9ydYaIe1Qj)
 
-[3] Ezgi Korkmaz. Underlying Functional Structure of Reinforcement Learning. Conference on Neural Information Processing Systems, **NeurIPS 2026**.   <br /> 
+[3] Ezgi Korkmaz. Underlying Functional Structure of Reinforcement Learning. Conference on Neural Information Processing Systems,  <br />**NeurIPS 2026**.   <br /> 
 **[[NeurIPS 2026]](https://neurips.cc/virtual/2026/loc/sydney/poster/155953)**
 [[Paper]](https://openreview.net/pdf?id=1aSms6I8hy)
 
